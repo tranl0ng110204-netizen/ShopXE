@@ -1,0 +1,32 @@
+.signUp_form{
+    justify-items: center;
+    margin-top: 200px;
+    padding-bottom: 100px;
+  
+
+}
+
+
+
+/*Sign In , Sign Up button*/
+.btn_form{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 400px;
+   
+  
+}
+
+.btn{
+
+    width: 269px;
+    margin-right: 22vw;
+    
+    
+ 
+}
+
+.link{
+    width: 250px;
+}

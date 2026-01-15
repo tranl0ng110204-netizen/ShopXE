@@ -1,0 +1,22 @@
+.product-body{
+    margin-top: 5vh;
+    height: 150vh;
+   
+}
+
+.label-product{
+    flex-direction: column;
+    
+}
+
+.product-type{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 55vh;
+
+}
+.label-type{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 4.5vh;
+}

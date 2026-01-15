@@ -1,0 +1,35 @@
+.check-order-info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30vw;
+    margin-left: 30vw;
+
+}
+
+
+
+.options{
+    display: grid;
+    width: 30vw;
+    
+}
+
+.radio-check{
+    border: 2px solid;
+    margin: 2vh 0;
+    margin-left: 3vw;
+    padding: 2vh 2vw;
+    width: 30vw;
+}
+
+.payment-option{
+    margin-left: 10vw;
+}
+
+.payment-btn{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10vh;
+}

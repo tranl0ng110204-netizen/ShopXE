@@ -1,0 +1,45 @@
+.product_list{
+    margin-top: 50px;
+    display: flex;          /* xếp ngang */
+    flex-wrap: wrap;        /* tự xuống dòng nếu tràn */
+    gap: 20px;
+    float: left;
+
+  
+    
+  
+}
+
+.card_product {
+  font-size:  15px;
+  border: 2px solid rgb(184, 160, 160);
+  width: 250px;
+  height: 370px;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+  margin-left: 5.5vw;
+  flex-direction: column; 
+  
+  
+
+
+}
+
+.product_img{
+    height: 200px;
+    padding-bottom: 10px;
+
+    align-items: center;
+    justify-content: center;
+    
+  
+   
+    
+}
+
+.title{
+  padding: 0;
+  text-align: center;
+ 
+}

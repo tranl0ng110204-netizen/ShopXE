@@ -1,0 +1,22 @@
+.main{
+    height: 2000px;
+}
+
+.btn_load{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 20vh;
+    font-size: 10vh;
+  
+    
+    
+}
+
+.navigate-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 55vw;
+}

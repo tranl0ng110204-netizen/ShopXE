@@ -1,0 +1,46 @@
+.admin_page_body{
+    display: flex;
+    margin: 0;
+}
+.menu{
+    display: block; 
+
+}
+.menu .ant-menu-item-group-list {
+     display: flex; 
+    flex-wrap: wrap; 
+}
+
+.content{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+}
+
+.custom-price-filter {
+  width: 30px; /* Độ rộng mong muốn */
+  
+}
+
+.ant-table-wrapper{
+    width: 50vw;
+    margin-top: 20vh;
+}
+
+.table_component{
+   
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.btn_table{
+   display: flex;
+   position: absolute;
+   margin-top: 10vh;
+   gap: 1vw;
+}
+
+

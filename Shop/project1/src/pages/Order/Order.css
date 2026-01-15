@@ -1,0 +1,39 @@
+.order-card{
+    width: 70%;
+}
+.total-pay{
+    width: 20vw;
+    border: 2px solid black;
+    display: flex;
+    float: right;
+    
+}
+
+.card-order{
+    display: flex;
+    border: 3px solid rgb(137, 154, 160);
+    border-radius: 15px;
+    width: 70vw;
+    margin-bottom: 2vh;
+    height: 10vh;
+    justify-content: center;
+
+
+}
+
+.item{
+    display: flex;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.delete :hover{
+    color: red;
+}
+
+.amount-item{
+    font-size: 19px;
+    margin: 0 0.2vw;
+}

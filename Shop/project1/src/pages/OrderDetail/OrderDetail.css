@@ -1,0 +1,26 @@
+.order-card-detail{
+    border: 3px solid;
+    margin: 5vh 10vw;
+    border-radius: 15px;
+}
+
+.product-title{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.order-detail{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+}
+
+.order-detail-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 8vw;
+    gap: 1vw;
+}

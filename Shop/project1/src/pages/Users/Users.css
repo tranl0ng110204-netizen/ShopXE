@@ -1,0 +1,69 @@
+.user_label{
+    justify-content: center;
+    align-items: center;
+    padding: 0px 30px;
+    padding-top: 10px;
+    font-size: 20px;
+   
+}
+
+.user_detail{
+    justify-content: center;
+    align-items: center;
+    padding: 0px 30px;
+    padding-top: 10px;
+    font-size: 20px;
+   
+}
+.user_update{
+    justify-content: center;
+    align-items: center;
+    padding: 0 25px;
+    
+
+}
+.input_update{
+    margin-top: 20px;
+    border: 2px solid black;
+}
+
+.update_btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width: 100vw;
+    margin: 10px 200px;
+   
+}
+
+.navigate_btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    width: 100vw;
+    margin: 10px 200px;
+    
+  
+}
+.update_avatar{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+
+.user_img_box{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.user_img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    
+}

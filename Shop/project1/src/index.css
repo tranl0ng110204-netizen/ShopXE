@@ -1,0 +1,90 @@
+/*navBar*/
+.nav_bar{
+  background: rgba(142, 124, 124, 0.295);
+}
+
+
+
+/*user_box*/
+.user_box{
+  float: right;
+  display: flex;  
+}
+
+.account_box{
+  float:right;
+  text-align: right;
+  margin-top: 30px;
+  margin-right: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  color: blue;
+
+}
+
+.user_icon{
+  font-size: 50px;
+  color: red;
+
+}
+
+
+
+.cart{
+  font-size: 50px;
+  color: red;
+  margin: 0px 10px;
+  cursor: pointer;
+}
+
+
+/* ================input box ===========*/
+
+.input_sreach{
+  display: flex;
+  margin: 20px ;
+  float: right;
+  height: 40px;
+  width: 500px;
+
+ 
+
+}
+
+.input_button{
+  height: 40px;
+  margin-left: 10px;
+}
+
+
+/*===========Nav_Menu===========*/
+li{
+
+  list-style:none;
+  font-size: 30px;
+  font-family: 'Times New Roman', Times, serif;
+  margin: 10px 10px;
+
+  
+
+}
+
+ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 10vw;
+  gap: 2vw;
+}
+
+/*=====Slider IMG======*/
+
+
+.slider_box{
+  height: 00px;
+  
+}
+.slider_img{
+  height:500px;
+
+}
